@@ -1,9 +1,17 @@
  <div align="center">
 
-<!-- Animated terminal heading -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2800&pause=900&color=00FF66&center=true&vCenter=true&width=650&lines=%3E+INITIALIZING+XISTINLUCIFER...;%3E+WELCOME+TO+MY+GITHUB;%3E+BUILDING+SOMETHING+INTERESTING;%3E+SYSTEM+ONLINE+%E2%9C%93" alt="Animated terminal introduction" />
+<p align="center">
+  <img src="assets/spinning-torus.gif" alt="Spinning Torus, animated ASCII art" width="720">
+</p>
 
-<br/>
+<h1 align="center">my-project</h1>
+
+<p align="center">
+  <img src="https://img.shields.io/github/license/you/my-project" alt="License">
+  <img src="https://img.shields.io/github/stars/you/my-project" alt="Stars">
+</p>
+
+<p align="center">A tiny tool that does one thing well.</p><br/>
 
 ```text
 ╭──────────────────────────────────────────────╮
