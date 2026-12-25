@@ -8,9 +8,6 @@
 │                                              │
 │  Developer | Creator | Tech Enthusiast       │
 │                                              │
-│  XISTINLUCIFER@GITHUB:~$ echo "Hello World!" │
-│  Hello World!                                │
-│                                              │
 │  XISTINLUCIFER@GITHUB:~$ █                   │
 ╰──────────────────────────────────────────────╯
 ```
