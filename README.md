@@ -1,33 +1,42 @@
-<div align="center">
+\<div align="center">
 
-<br/>
+\<br/>
 
 ```text
-╭──────────────────────────────────────────────╮
-│  XISTINLUCIFER@GITHUB:~$ whoami              │
-│                                              │
-│  Developer | Creator | Tech Enthusiast       │
-│                                              │
-│  XISTINLUCIFER@GITHUB:~$ █                   │
-╰──────────────────────────────────────────────╯
+╭────────────────────────────────────────────────────────╮
+│                                                        │
+│  Last login: Always on GitHub                          │
+│                                                        │
+│  xistinlucifer@Mac ~ % whoami                          │
+│                                                        │
+│  XistinLucifer                                         │
+│  Developer | Creator | Tech Enthusiast                 │
+│                                                        │
+│  xistinlucifer@Mac ~ % cat profile.sh                  │
+│                                                        │
+│  NAME="XistinLucifer"                                  │
+│  ROLE="Developer"                                      │
+│  STATUS="Always learning"                              │
+│  MINDSET="Build. Break. Learn. Repeat."                │
+│                                                        │
+│  xistinlucifer@Mac ~ % ls ~/currently_exploring        │
+│                                                        │
+│   software-development/                                │
+│   embedded-systems/                                    │
+│   electronics-hardware/                                │
+│   creative-tech-projects/                              │
+│                                                        │
+│  xistinlucifer@Mac ~ % cat connect.txt                 │
+│                                                        │
+│  GitHub → github.com/XistinLucifer                     │
+│                                                        │
+│  xistinlucifer@Mac ~ % █                               │
+│                                                        │
+╰────────────────────────────────────────────────────────╯
 ```
 
-```bash
-NAME="XistinLucifer"
-ROLE="Developer"
-STATUS="Always learning"
-MINDSET="Build. Break. Learn. Repeat."
-```
+\<br/>
 
-CURRENTLY_EXPLORING
 
-- Software development
-- Embedded systems
-- Electronics and hardware
-- Creative tech projects
 
-CONNECT
-
-[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00FF66)](https://github.com/XistinLucifer)
-
-<br/>
+\</div>
