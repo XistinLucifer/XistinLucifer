@@ -11,7 +11,9 @@
   <img src="https://img.shields.io/github/stars/you/my-project" alt="Stars">
 </p>
 
-<p align="center">A tiny tool that does one thing well.</p><br/>
+<p align="center">A tiny tool that does one thing well.</p>
+
+<br/>
 
 ```text
 ╭──────────────────────────────────────────────╮
